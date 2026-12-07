@@ -21,13 +21,13 @@
                          "react-dom":  "19.3.1",
 "three":  "^0.187.0",
         "framer-motion":  "^14.14.0",
-                         "lucide-react":  "^1.77.0",
+                         "lucide-react":  "^1.86.0",
                          "zod":  "^4.6.7",
-                         "@neondatabase/serverless":  "^1.2.1",
-                         "@electric-sql/pglite":  "^0.5.17",
+                         "@neondatabase/serverless":  "^1.2.2",
+                         "@electric-sql/pglite":  "^0.6.1",
                          "qrcode":  "^1.5.4",
                          "clsx":  "^2.1.1",
-                         "tailwind-merge":  "^3.7.1",
+                         "tailwind-merge":  "^3.7.3",
                          "@capacitor/core":  "^8.6.2",
                          "@huggingface/transformers":  "^4.3.2"
                      },
@@ -42,7 +42,7 @@
                             "eslint-config-next":  "16.4.6",
                             "tailwindcss":  "^4",
                             "@tailwindcss/postcss":  "^4",
-                            "vitest":  "^5.1.1",
+                            "vitest":  "^5.1.2",
                             "@capacitor/cli":  "^8.6.2"
                         }
 }
