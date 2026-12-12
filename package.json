@@ -28,7 +28,7 @@
                          "qrcode":  "^1.5.4",
                          "clsx":  "^2.1.1",
                          "tailwind-merge":  "^3.7.3",
-                         "@capacitor/core":  "^8.6.2",
+                         "@capacitor/core":  "^9.1.1",
                          "@huggingface/transformers":  "^4.3.2"
                      },
     "devDependencies":  {
